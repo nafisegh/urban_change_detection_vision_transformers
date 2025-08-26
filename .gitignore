@@ -17,3 +17,24 @@ wandb/
 *.h5
 *.pt
 *.pth
+# envs
+venv/
+.venv/
+env/
+
+# caches & artifacts
+__pycache__/
+.ipynb_checkpoints/
+*.log
+checkpoints/
+runs/
+wandb/
+
+# large data/binaries (adjust as needed)
+data/
+*.tif
+*.tiff
+*.jp2
+*.npz
+*.pt
+*.pth
