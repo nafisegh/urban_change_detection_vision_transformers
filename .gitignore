@@ -38,3 +38,6 @@ data/
 *.npz
 *.pt
 *.pth
+venv/
+.venv/
+env/
