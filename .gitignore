@@ -41,3 +41,39 @@ data/
 venv/
 .venv/
 env/
+# Ignore all data by default
+data/**
+
+# Re-include the data directory and its subfolders
+!data/
+!data/**/
+
+# Allow common image types (add or remove as needed)
+!data/**/*.png
+!data/**/*.jpg
+!data/**/*.jpeg
+!data/**/*.gif
+# If you also want TIFFs (large sometimes):
+# !data/**/*.tif
+# !data/**/*.tiff
+# Ignore all data by default
+data/**
+
+# Re-include the data directory and its subfolders
+!data/
+!data/**/
+
+# Allow common image types (add or remove as needed)
+!data/**/*.png
+!data/**/*.jpg
+!data/**/*.jpeg
+!data/**/*.gif
+# If you also want TIFFs (large sometimes):
+# !data/**/*.tif
+# !data/**/*.tiff
+data/**
+!data/
+!data/**/
+!data/**/*.png
+!data/**/*.jpg
+!data/**/*.jpeg
